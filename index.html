@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamila Vallejo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Assets/image">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <div class="logo"><i class="fas fa-code"></i> Mi Portafolio</div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#sobre-mi"><i class="fas fa-user"></i> Sobre Mí</a></li>
+                    <li><a href="#habilidades"><i class="fas fa-tools"></i> Habilidades</a></li>
+                    <li><a href="#proyectos"><i class="fas fa-project-diagram"></i> Proyectos</a></li>
+                    <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="code-rain">
+            <div class="code-line">function hello() { console.log("Hola!"); }</div>
+            <div class="code-line">const portfolio = "Modern";</div>
+            <div class="code-line">if (skills) { develop(); }</div>
+            <div class="code-line">class Developer { constructor() { this.code(); } }</div>
+            <div class="code-line">import React from 'react';</div>
+            <div class="code-line">git commit -m "Awesome portfolio"</div>
+        </div>
+        <h1>Hola, soy Yamila Vallejo</h1>
+        <p>Tec.Superior en Desarrollo de Software</p>
+        <a href="#sobre-mi" class="btn"><i class="fas fa-arrow-down"></i> Conóceme</a>
+    </section>
+
+    <section id="sobre-mi" class="fade-in">
+        <h2>Sobre Mí</h2>
+        <div class="about-content">
+            <p>Soy Técnica Superior en Desarrollo de Software con enfoque en desarrollo web.
+                Trabajo con tecnologías como HTML, CSS, JavaScript, PHP y Python,
+                y tengo conocimientos básicos de Node.js. Me interesa seguir creciendo
+                como desarrolladora, creando proyectos que me permitan aplicar y ampliar mis conocimientos
+                en programación.</p>
+            <div class="contenedor">
+                <img src="Assets/image/image3.png" class="animate__animated animate__backInRight" alt="Imagen animada">
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="fade-in">
+        <h2>Mis Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill">
+                <i class="fab fa-html5"></i>
+                <h3>HTML</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <i class="fab fa-js-square"></i>
+                <h3>JavaScript</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 80%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <i class="fab fa-node-js"></i>
+                <h3>Node.js</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 70%"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 65%"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <i class="fas fa-database"></i>
+                <h3>MySQL</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <i class="fab fa-php"></i>
+                <h3>PHP</h3>
+                <div class="progress-bar">
+                    <div class="progress php"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="proyectos" class="fade-in">
+        <h2>Mi Proyecto</h2>
+        <div class="project-grid">
+            <div class="project">
+                <i class="fas fa-code"></i>
+                <h3>Proyecto</h3>
+                <p>Tienda en Línea implementando HTML, CSS, JavaScript y PHP. El proyecto incluye un sistema de gestión
+                    de usuarios, carrito, pedidos,historial y generación de facturas. </p>
+                <button class="btn" onclick="openVideoWindow()"><i class="fas fa-play"></i> Ver Video</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+
+        <div class="contact-header">
+            <h2>Contacto</h2>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p>yamileh016@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Teléfono</h3>
+                <p>+54 9 261 593-1032</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="icon">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+                <h3>Ubicación</h3>
+                <p>Mendoza, Argentina</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Yamila Vallejo</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

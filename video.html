@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video del Proyecto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+        body {
+            background: linear-gradient(135deg, #0b1220, #101a36);
+            color: #e0e0e0;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            overflow: hidden;
+            animation: backgroundShift 12s ease-in-out infinite;
+        }
+        @keyframes backgroundShift {
+            0% { background: linear-gradient(135deg, #0b1220, #101a36); }
+            50% { background: linear-gradient(135deg, #101a36, #161f45); }
+            100% { background: linear-gradient(135deg, #0b1220, #101a36); }
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            text-align: center;
+            color: #f5f7ff;
+            letter-spacing: 0.05em;
+            position: relative;
+        }
+
+        h1::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 2px;
+            margin: 14px auto 0;
+            background: linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0));
+            border-radius: 2px;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(67, 198, 172, 0.6); }
+            to { text-shadow: 0 0 25px rgba(25, 22, 84, 0.8), 0 0 35px rgba(67, 198, 172, 0.6); }
+        }
+        .video-container {
+            position: relative;
+            width: min(900px, 95vw);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+            background: rgba(255, 255, 255, 0.08);
+            padding: 5px;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        video {
+            width: 100%;
+            height: auto;
+            border-radius: 0;
+            display: block;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        }
+        .close-btn {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            border: none;
+            background: rgba(255, 255, 255, 0.1);
+            color: #e0e0e0;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .close-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+    <h1 class="animate__animated animate__fadeInDown">Tienda en Línea</h1>
+    <div class="video-container animate__animated animate__fadeInUp">
+        <video id="projectVideo" controls autoplay>
+            <source id="videoSource" type="video/mp4">
+            Tu navegador no soporta el elemento video.
+        </video>
+        <script>
+            // URL codificada en Base64 para evitar que aparezca directamente en el HTML
+            const encodedVideoUrl = 'QXNzZXRzL2ltYWdlLzAzMDgubXA0'; // "Assets/image/0308.mp4"
+            const videoUrl = atob(encodedVideoUrl);
+            document.getElementById('videoSource').setAttribute('src', videoUrl);
+            document.getElementById('projectVideo').load();
+        </script>
+    </div>
+</body>
+</html>
